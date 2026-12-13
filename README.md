@@ -1,9 +1,9 @@
 # Peta Jalan EPSS 2028 & UU No. 28 Tahun 2026 SDI — Kab. Mempawah
 
-Paparan web statis (56 slide editorial horizontal) yang menghimpun kutipan verbatim regulasi, surat resmi, dan data empiris persiapan Evaluasi Penyelenggaraan Statistik Sektoral (EPSS) Kabupaten Mempawah menuju 2028.
+Paparan web statis (60 slide editorial horizontal) yang menghimpun kutipan verbatim regulasi, surat resmi, dan data empiris persiapan Evaluasi Penyelenggaraan Statistik Sektoral (EPSS) Kabupaten Mempawah menuju 2028.
 
 ## Fitur Utama
-- **Navigasi**: Panah kiri/kanan (`←` / `→`), gulir, usap sentuh, atau tekan `ESC` untuk melihat ikhtisar ke-56 slide.
+- **Navigasi**: Panah kiri/kanan (`←` / `→`), gulir, usap sentuh, atau tekan `ESC` untuk melihat ikhtisar ke-60 slide.
 - **Mode Presenter (`P`)**: Tampilan dua layar dengan pratinjau `16:9` (halaman saat ini + berikutnya), pengatur waktu, dan catatan pembicara berbahasa Indonesia di setiap slide.
 - **Mode Statis (`B`)**: Menonaktifkan latar animasi untuk perangkat hemat daya.
 
